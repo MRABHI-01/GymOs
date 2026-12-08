@@ -1,9 +1,10 @@
+import { GOALS } from '../lib/goals'
 import { useState, useEffect } from 'react'
 import { supabase } from '../lib/supabase'
 import ProgressBar from '../components/ProgressBar'
 import { startOfMonth, addMonths, formatMonthLabel, toDateKey, formatDayLabel } from '../lib/dates'
 
-const MONTHLY_BUDGET = 10000 // later: user setting
+const MONTHLY_BUDGET = GOALS.monthly_budget
 
 const CATEGORIES = {
   gym: { label: 'Gym', icon: '🏋️' },

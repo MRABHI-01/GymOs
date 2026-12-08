@@ -1,10 +1,11 @@
+import { GOALS } from '../lib/goals'
 import { useState, useEffect } from 'react'
 import { supabase } from '../lib/supabase'
 import ProgressBar from '../components/ProgressBar'
 import DateSwitcher from '../components/DateSwitcher'
 import { startOfDay, toDateKey } from '../lib/dates'
 
-const GOALS = { water_ml: 3000, steps: 10000, sleep_hours: 8 }
+
 
 const MOODS = [
   { value: 1, emoji: '😫', label: 'Awful' },

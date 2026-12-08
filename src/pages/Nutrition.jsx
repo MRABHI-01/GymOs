@@ -1,11 +1,12 @@
-   import DateSwitcher from '../components/DateSwitcher'
+import { GOALS as TARGETS } from '../lib/goals'
+  import DateSwitcher from '../components/DateSwitcher'
    import { startOfDay, addDays, formatDayLabel } from '../lib/dates'
 import { useState, useEffect } from 'react'
 import { supabase } from '../lib/supabase'
 import ProgressBar from '../components/ProgressBar'
 
 // Daily goals (later we'll let users set their own in a Settings page)
-const TARGETS = { calories: 2500, protein: 150, carbs: 300, fat: 70 }
+
 const MEAL_TYPES = ['breakfast', 'lunch', 'dinner', 'snack']
 const emptyForm = { name: '', meal_type: 'breakfast', calories: '', protein: '', carbs: '', fat: '' }
 
